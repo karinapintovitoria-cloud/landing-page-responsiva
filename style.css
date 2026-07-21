@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins', sans-serif;
+    background:#f6dceb;
+    color:#444;
+
+}
+
+header{
+
+    background:#f0bfe0;
+    text-align:center;
+    padding:70px;
+
+}
+
+header h1{
+
+    color:#d66095;
+    font-size:40px;
+
+}
+
+header p{
+
+    margin:20px 0;
+    font-size:18px;
+
+}
+
+button{
+
+    background:#da6588;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:20px;
+
+}
+
+button:hover{
+
+    background:#da6588;
+
+}
+
+.sobre{
+
+    text-align:center;
+    padding:40px;
+
+}
+
+.formulario{
+
+    width:400px;
+    max-width:90%;
+    margin:auto;
+    padding-bottom:50px;
+
+}
+
+form{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+input,
+textarea{
+
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+
+}
